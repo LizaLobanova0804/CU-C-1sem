@@ -138,7 +138,7 @@ auto main() -> int {
         return 0;
       }
     }
-    std::cout << "Square\n";
+    std::cout << "Sq_uare\n";
     return 0;
   }
 
