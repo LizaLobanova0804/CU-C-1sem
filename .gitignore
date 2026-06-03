@@ -1,5 +1,5 @@
 # Исполняемые файлы
-deq_ue
+deque
 *.exe
 *.out
 
